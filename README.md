@@ -146,6 +146,12 @@ Counts below represent **sales transaction rows**, not necessarily individual un
 The project demonstrates how PostgreSQL can turn a cleaned, normalized sales dataset into interpretable business metrics. The strongest supported findings are **high transaction-value dispersion**, **large revenue contribution from ages 25–54**, **Electronics' leading transaction frequency**, **smaller later first-purchase cohorts**, and **substantial cumulative revenue** over 2022–2025. These findings are useful starting points for business decisions, but profitability, retention, and causality should be evaluated with additional measures rather than inferred from these charts alone.
 
 
-
-
+## Diagrams
+![alt text](image.png)
+![alt text](image-2.png)
+![alt text](image-1.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
 
